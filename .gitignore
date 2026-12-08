@@ -1,0 +1,6 @@
+pin.txt
+.secret
+*.secret
+__pycache__/
+*.pyc
+~$*
